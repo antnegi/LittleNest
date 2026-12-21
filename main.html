@@ -1,0 +1,125 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Little Nest | Twinkle’s pregnancy</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(94%,1010px);background:#fcfaf7;color:#422f3a;font:16px/1.5 system-ui}header,section,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:25px 0}strong,h1,h2,b{font:normal 32px Georgia}strong{font-size:26px}strong span{color:#bd626a}button,input,select{font:inherit;color:inherit}button,select{border:1px solid #e4dcd9;border-radius:24px;background:white;padding:10px 17px;font-size:14px;cursor:pointer}button:hover{border-color:#a05263}.primary{background:#733c53;color:white;border:0}main{background:linear-gradient(108deg,#f9e7df,#f3ccd0 63%,#e2cddd);border-radius:28px;position:relative;overflow:hidden;padding:38px 5%}svg{position:absolute;right:0;bottom:0;width:48%;height:100%}article{position:relative;width:54%}small{font-size:12px;letter-spacing:1.6px;font-weight:650;color:#864759}h1{font-size:clamp(34px,5vw,55px);letter-spacing:-1.6px;margin:10px 0 16px}b{font-size:42px}progress{width:100%;height:8px;border:0;background:#fff9;border-radius:10px;overflow:hidden;accent-color:#a45466;display:block;margin:18px 0 7px}progress::-webkit-progress-bar{background:#fff9}progress::-webkit-progress-value{background:#a45466;border-radius:12px}nav,footer,p{font-size:14px;color:#715e67}section{margin:30px 0 14px}h2{margin:0}.row{padding:19px 22px;background:white;border-bottom:1px solid #eee7e4;justify-content:start;gap:18px}.row:first-child{background:#fff4ed}#list{border-radius:20px;overflow:hidden;border:1px solid #eee7e4}time{text-align:center;font-size:13px;min-width:53px;color:#944c5d}time b{display:block;font-size:26px}input[type=checkbox]{width:21px;height:21px;accent-color:#87445a;flex:none;cursor:pointer}details{flex:1}summary{cursor:pointer;font-weight:600}summary::marker{color:#b36d79}input:checked~details summary{text-decoration:line-through;color:#81777c}footer{margin:24px 0 50px}a{color:#88465b}dialog{max-width:min(430px,94%);border:none;border-radius:20px;padding:28px;color:inherit}dialog::backdrop{background:#321b2955}input[type=date]{padding:10px;margin:12px 0;width:100%}
+@media(max-width:680px){body{width:92%}main{padding:25px 6% 115px}article{width:100%}svg{height:138px;width:210px;right:-10px;bottom:-12px}header{flex-wrap:wrap;padding:16px 0}strong{font-size:21px}button,select{padding:9px 11px;font-size:13px}.row{padding:16px 10px;gap:9px}h2{font-size:25px}nav{font-size:12px}.row small{letter-spacing:0.6px}}
+</style>
+
+<style>
+body{width:100%;background:#f6daca;color:#422e50}
+#sky{min-height:100svh;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(#bbb5e2,#e5ceec 35%,#ffd8cc 70%,#ffdfac)}
+header{padding:24px 5%;z-index:3}header button{background:#ffffff60;border-color:#fff8}
+#sky .primary{background:#483356;color:white}
+#stars,.land,.mist{position:absolute;inset:0;pointer-events:none;z-index:-1}
+#stars i{position:absolute;background:#fff9df;clip-path:polygon(50% 0,60% 39%,100% 50%,60% 61%,50% 100%,40% 61%,0 50%,40% 39%);animation:shine 3s infinite alternate}
+@keyframes shine{from{opacity:.15;transform:scale(.5)}to{opacity:1;transform:scale(1.2) rotate(30deg)}}
+.mist{inset:auto;top:21%;width:25vw;height:4vw;border-radius:50%;background:#fff7ec88;filter:blur(4px);animation:drift 14s ease-in-out infinite alternate}
+.mist:before,.mist:after{content:'';position:absolute;background:#fff7ecaa;left:16%;width:40%;height:180%;bottom:15%;border-radius:50%}
+.mist:after{left:47%;height:124%;width:34%}
+@keyframes drift{to{transform:translateX(7vw)}}
+.land{width:100%;height:29%;top:auto}
+#center{margin:auto;text-align:center;width:100%;padding:0 12px 13vh;animation:rise .9s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+#moon{display:block;position:relative;width:auto;height:clamp(105px,19vh,190px);margin:0 auto 8px;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 0 26px #fff3bf)}
+@keyframes float{50%{transform:translateY(-9px) rotate(-4deg)}}
+#center small{color:#705372;letter-spacing:3px}
+h1{font-size:clamp(35px,5vw,68px);margin:10px auto 20px;letter-spacing:-.04em}
+#clock{display:flex;justify-content:center;align-items:flex-start;margin:0 auto 24px;gap:clamp(3px,1.3vw,20px)}
+#clock div{display:grid;gap:8px;font:clamp(9px,1vw,13px) system-ui;text-transform:uppercase;letter-spacing:.14em}
+#clock b,#clock em{font:400 clamp(41px,8vw,106px)/1.05 Georgia;font-variant-numeric:tabular-nums;letter-spacing:-.045em}
+#clock b{min-width:1.23em}#clock em{color:#966582;font-size:clamp(31px,6vw,80px);line-height:1.24}
+#clock .tick{animation:tick .36s ease-out}@keyframes tick{from{opacity:.4;transform:translateY(-5px)}}
+#openPlan{margin-top:24px;padding:16px 30px;font-weight:600;font-size:16px;border-radius:36px;box-shadow:0 8px 25px #53325b30;transition:.25s}
+#openPlan:hover{transform:translateY(-3px);background:#643d66}
+#care{width:min(94%,860px);max-width:none;background:#fcfaf7;max-height:88svh;padding:0 4% 12px}
+#care section{position:sticky;top:0;background:#fcfaf7;margin:0;padding:20px 0;z-index:2}
+#care section h2{margin-right:auto}#hero{width:100%}#hero h1{font-size:30px}
+#care #hero{display:none}#care footer{margin-bottom:10px}
+@media(max-width:600px){header{padding:17px 4%;gap:3px}#center{padding-bottom:16vh}#clock{gap:6px}#clock b{font-size:12vw}#clock em{font-size:9vw}.land{height:22%}#dateLine{font-size:14px}#care section{gap:4px}#care section h2{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<div id=sky><div id=stars></div><div class=mist style="left:-9%"></div><div class=mist style="right:-3%;top:32%;animation-delay:-9s"></div><div class=mist style="left:-15%;top:64%;animation-delay:-6s"></div>
+<header><strong><span>♥</span> Little Nest</strong><div><button onclick="settings.showModal()">Edit dates</button> <button class=primary onclick="alerts.showModal()">Reminders</button></div></header>
+<div id=center><svg id=moon viewBox="30 20 390 315" aria-hidden="true">
+<defs><linearGradient id=g x2=".6" y2="1"><stop stop-color="#ffefbf"/><stop offset="1" stop-color="#ffb579"/></linearGradient><path id=s d="M0 -13 Q1 -1 9 0 Q1 1 0 13 Q-1 1 -9 0 Q-1 -1 0 -13" fill="#fff8d9"/><path id=c d="M0 80Q0 43 46 43C55 -9 130 -13 146 35Q190 13 210 61Q240 56 258 80Z"/></defs>
+<circle cx="245" cy="158" r="148" fill="#fff4dc" opacity=".25"/>
+<use href="#c" x="244" y="166" fill="#fff4ef" opacity=".65"/>
+<path d="M271 44A115 115 0 1 0 348 221Q254 238 216 161Q185 93 271 44" fill="url(#g)" stroke="#ffedc4" stroke-width="3"/>
+<ellipse cx="156" cy="173" rx="16" ry="10" fill="#ef947d" opacity=".65"/>
+<path d="M153 141q11 15 25 1m-5 26q9 10 17 0" fill="none" stroke="#7b4946" stroke-width="3" stroke-linecap="round"/>
+<g fill="#fff8ef"><use href="#c" x="22" y="215"/><use href="#c" x="182" y="228"/><use href="#c" x="318" y="194"/><path d="M0 330V298Q28 260 95 285L460 270V330"/></g>
+<use href="#s" x="77" y="108"/><use href="#s" x="289" y="130"/><use href="#s" x="383" y="76"/><use href="#s" x="54" y="205"/><use href="#s" x="350" y="162"/><g fill="white"><circle cx="112" cy="55" r="3"/><circle cx="262" cy="176" r="4"/><circle cx="410" cy="138" r="3"/><circle cx="319" cy="68" r="4"/></g></svg>
+
+<small id=stage></small><h1>Until we meet you</h1>
+<div id=clock role=timer><div><b></b>Days</div><em>:</em><div><b></b>Hours</div><em>:</em><div><b></b>Minutes</div><em>:</em><div><b></b>Seconds</div></div>
+<div id=dateLine></div><button class=primary id=openPlan onclick="care.showModal()">View care checklist &nbsp; →</button></div>
+<svg class=land preserveAspectRatio="none" viewBox="0 0 1440 280" aria-hidden=true>
+<defs><path id=pine d="M0 -110L-15 -65H-9L-23 -34H-15L-32 -4H-3V14H4V-4H31L14 -34H22L9 -65H15Z"/></defs>
+<path fill="#dda2ac" d="M0 8Q190 41 380 141T890 120Q1230 60 1440 10V280H0"/>
+<path fill="#ae86ab" d="M0 60Q200 22 540 169T1180 100L1440 36V280H0"/>
+<g fill="#765880"><use href="#pine" transform="translate(0 90) scale(0.7899999999999999)"/><use href="#pine" transform="translate(18 103.32218681796255) scale(0.7891214401139414)"/><use href="#pine" transform="translate(36 108.90036123423744) scale(0.7864911770696142)"/><use href="#pine" transform="translate(54 106.10337476282838) scale(0.7821254273133378)"/><use href="#pine" transform="translate(72 101.98628317694957) scale(0.7760511071441187)"/><use href="#pine" transform="translate(90 104.79704750538465) scale(0.7683056667657167)"/><use href="#pine" transform="translate(108 116.38651549999892) scale(0.7589368593936847)"/><use href="#pine" transform="translate(126 130.49992222032216) scale(0.7480024468409162)"/><use href="#pine" transform="translate(144 138.52070676310225) scale(0.7355698433968599)"/><use href="#pine" transform="translate(162 137.3858169871042) scale(0.7217157001960087)"/><use href="#pine" transform="translate(180 132.39521793674254) scale(0.706525432638166)"/><use href="#pine" transform="translate(198 132.33256512667148) scale(0.6900926937741022)"/><use href="#pine" transform="translate(216 141.383083287439) scale(0.6725187969033549)"/><use href="#pine" transform="translate(234 155.27932555538578) scale(0.6539120909440455)"/><use href="#pine" transform="translate(252 165.2183941464423) scale(0.6343872924257709)"/><use href="#pine" transform="translate(270 165.94915752902145) scale(0.6140647782240506)"/><use href="#pine" transform="translate(288 160.5941233699085) scale(0.59306984339686)"/><use href="#pine" transform="translate(306 157.77276874493367) scale(0.5715319286989331)"/><use href="#pine" transform="translate(324 163.67113357355618) scale(0.5495838225364658)"/><use href="#pine" transform="translate(342 176.34886528824723) scale(0.5273608422824358)"/><use href="#pine" transform="translate(360 187.5178001555947) scale(0.505)"/><use href="#pine" transform="translate(378 190.15687006482125) scale(0.48263915771756416)"/><use href="#pine" transform="translate(396 184.96223260709985) scale(0.4604161774635341)"/><use href="#pine" transform="translate(414 179.7024123183414) scale(0.438468071301067)"/><use href="#pine" transform="translate(432 182.07134067680218) scale(0.4169301566031399)"/><use href="#pine" transform="translate(450 192.6101840368404) scale(0.3959352217759494)"/><use href="#pine" transform="translate(468 204.20560504905754) scale(0.37561270757422915)"/><use href="#pine" transform="translate(486 208.62576016814467) scale(0.35608790905595455)"/><use href="#pine" transform="translate(504 204.08487340662464) scale(0.3374812030966452)"/><use href="#pine" transform="translate(522 196.88155788600548) scale(0.3199073062258977)"/><use href="#pine" transform="translate(540 195.60462532298223) scale(0.303474567361834)"/><use href="#pine" transform="translate(558 203.23354053707985) scale(0.2882842998039912)"/><use href="#pine" transform="translate(576 214.39633134931108) scale(0.27443015660313996)"/><use href="#pine" transform="translate(594 220.30602315777858) scale(0.26199755315908374)"/><use href="#pine" transform="translate(612 216.8370669109098) scale(0.2510631406063152)"/><use href="#pine" transform="translate(630 208.31633335544228) scale(0.2416943332342833)"/><use href="#pine" transform="translate(648 203.54325403996106) scale(0.23394889285588125)"/><use href="#pine" transform="translate(666 207.69817578579577) scale(0.22787457268666217)"/><use href="#pine" transform="translate(684 217.57835250373486) scale(0.22350882293038576)"/><use href="#pine" transform="translate(702 224.54158339293124) scale(0.22087855988605853)"/><use href="#pine" transform="translate(720 222.4511316047935) scale(0.22)"/><use href="#pine" transform="translate(738 213.3174028420433) scale(0.2208785598860585)"/><use href="#pine" transform="translate(756 205.44945123748468) scale(0.22350882293038574)"/><use href="#pine" transform="translate(774 205.81580969307979) scale(0.22787457268666217)"/><use href="#pine" transform="translate(792 213.63806182544633) scale(0.23394889285588127)"/><use href="#pine" transform="translate(810 221.107195295745) scale(0.24169433323428324)"/><use href="#pine" transform="translate(828 220.56412352619768) scale(0.25106314060631507)"/><use href="#pine" transform="translate(846 211.54263578415816) scale(0.2619975531590837)"/><use href="#pine" transform="translate(864 201.19951792365754) scale(0.27443015660313996)"/><use href="#pine" transform="translate(882 197.7363904627158) scale(0.28828429980399123)"/><use href="#pine" transform="translate(900 202.86119302687155) scale(0.3034745673618339)"/><use href="#pine" transform="translate(918 210.2201884865689) scale(0.3199073062258975)"/><use href="#pine" transform="translate(936 211.24209144395084) scale(0.33748120309664514)"/><use href="#pine" transform="translate(954 203.021252385918) scale(0.35608790905595444)"/><use href="#pine" transform="translate(972 190.99213005574535) scale(0.3756127075742291)"/><use href="#pine" transform="translate(990 183.93614980423197) scale(0.3959352217759492)"/><use href="#pine" transform="translate(1008 185.9116142759993) scale(0.4169301566031399)"/><use href="#pine" transform="translate(1026 192.52626391257135) scale(0.438468071301067)"/><use href="#pine" transform="translate(1044 194.97947218084926) scale(0.4604161774635341)"/><use href="#pine" transform="translate(1062 188.15769375085205) scale(0.48263915771756427)"/><use href="#pine" transform="translate(1080 175.34024143729627) scale(0.5049999999999999)"/><use href="#pine" transform="translate(1098 165.18891549153383) scale(0.5273608422824356)"/><use href="#pine" transform="translate(1116 163.78919907478073) scale(0.5495838225364656)"/><use href="#pine" transform="translate(1134 169.06030066675734) scale(0.5715319286989329)"/><use href="#pine" transform="translate(1152 172.67341691852704) scale(0.59306984339686)"/><use href="#pine" transform="translate(1170 167.7145659223513) scale(0.6140647782240506)"/><use href="#pine" transform="translate(1188 155.04680904925394) scale(0.6343872924257707)"/><use href="#pine" transform="translate(1206 142.52245539736612) scale(0.6539120909440455)"/><use href="#pine" transform="translate(1224 137.76953566055045) scale(0.6725187969033547)"/><use href="#pine" transform="translate(1242 141.18461905434663) scale(0.6900926937741023)"/><use href="#pine" transform="translate(1260 145.57433586121513) scale(0.706525432638166)"/><use href="#pine" transform="translate(1278 142.77517866723042) scale(0.7217157001960086)"/><use href="#pine" transform="translate(1296 131.1653579244888) scale(0.7355698433968599)"/><use href="#pine" transform="translate(1314 117.16233666426125) scale(0.7480024468409161)"/><use href="#pine" transform="translate(1332 109.32920787730572) scale(0.7589368593936847)"/><use href="#pine" transform="translate(1350 110.50847389792176) scale(0.7683056667657167)"/><use href="#pine" transform="translate(1368 115.21538449901067) scale(0.7760511071441186)"/><use href="#pine" transform="translate(1386 114.687376268037) scale(0.7821254273133378)"/><use href="#pine" transform="translate(1404 104.94717152585599) scale(0.7864911770696142)"/><use href="#pine" transform="translate(1422 90.46635028280848) scale(0.7891214401139414)"/><path d="M0 80Q720 345 1440 80V280H0"/></g>
+<path fill="#483555" d="M0 108Q370 266 750 253T1440 118V280H0"/></svg></div>
+<dialog id=care aria-label="Care checklist"><article id=hero></article><section><h2>Care timeline</h2><select id=filter aria-label="Filter timeline" onchange="render()"><option>Upcoming</option><option>Completed</option><option>All steps</option></select><button aria-label="Close checklist" onclick="care.close()">✕</button></section>
+<div id=list></div>
+<footer>These are planning dates. Follow Twinkle’s obstetrician’s schedule, especially for a multiple or higher-risk pregnancy. Contact maternity care immediately for bleeding, severe pain, fluid leakage or reduced movements once established. Don’t wait for a reminder.
+<p>Saved in this browser only · Guidance from <a href="https://nhm.gov.in/index1.php?lang=1&level=2&lid=218&sublinkid=822">India NHM</a>, <a href="https://cdn.who.int/media/docs/default-source/tetanus/9789241515610-eng.pdf">WHO</a> and <a href="https://www.nhs.uk/pregnancy/your-pregnancy-care/ultrasound-scans/">NHS</a></p></footer></dialog>
+<dialog id=settings><h2>Pregnancy dates</h2><p>Change either date to recalculate the timeline. A clinician’s due date takes priority. The start date then represents the equivalent dating reference.</p>Start date (initially LMP)<input type=date id=start>Estimated due date<input type=date id=end><button onclick="settings.close();render()">Cancel</button> <button class=primary onclick="if(end.value){localStorage.edd=end.value;settings.close();render()}">Save dates</button></dialog>
+<dialog id=alerts><h2>Calendar reminders</h2><p>Import the downloaded file into each person’s calendar. It includes future unchecked steps at 9 am India time with alerts one day before and at the start. Check your calendar’s notification settings after import.</p><p>Events contain care details. Choose a private calendar. Imports don’t sync. Remove old events before importing a revised plan.</p><button onclick="alerts.close()">Close</button> <button class=primary onclick="downloadPlan()">Download .ics</button></dialog>
+<script>
+const tasks=[
+[5,'Book the first antenatal visit','Register early. Review folic acid, medicines, health history and whether an early ultrasound is needed.'],
+[5,'Plan baseline tests and vaccines','Ask about CBC, blood group and Rh, antibodies, urine, thyroid, glucose, HIV, hepatitis B and syphilis screening. Review Td history and schedule any doses with the clinic.'],
+[7,'Review early results','Discuss dating, pregnancy location and number of babies with the doctor. Confirm the next visit.'],
+[9,'Book first-trimester screening','Discuss screening choices and timing before the scan window. Check the next Td dose date if applicable.'],
+[11,'Dating and NT scan discussion','Weeks 11–14. Confirm exact timing with the scan centre and review screening results with the doctor.'],
+[14,'Review supplements','Confirm prescribed iron, folic acid and calcium timing. Book the anatomy scan.'],
+[16,'Check in with the clinic','Review results, blood pressure and any symptoms. Confirm vaccination appointments.'],
+[18,'Anatomy scan','Usually weeks 18–21. Bring previous reports and arrange a review.'],
+[20,'Midpregnancy appointment','Discuss scan findings, blood pressure, urine checks and when to expect movements.'],
+[24,'Gestational diabetes screening','If early testing was normal, arrange repeat screening at 24–28 weeks. Follow the lab’s instructions.'],
+[26,'Review glucose and growth','Review results and discuss fetal movement patterns, blood pressure and repeat blood counts.'],
+[28,'Review Rh status and immunisations','Ask about anti-D if Rh negative, repeat blood tests and any vaccines due.'],
+[30,'Growth check and hospital planning','Discuss growth, movement and blood pressure. Check maternity coverage and hospital admission steps.'],
+[32,'Prepare for delivery','Plan transport, support at home and emergency contacts. Ask whether further scans are advised.'],
+[34,'Antenatal visit and hospital bag','Review growth and birth preferences. Pack records, essentials and identification.'],
+[36,'Check baby’s position','Review labour signs, when to go in and how to contact the maternity unit.'],
+[38,'Late pregnancy appointment','Confirm the birth plan, feeding support and postnatal follow-up.'],
+[40,'Due date review','If still pregnant, confirm monitoring and delivery plans with the maternity team.']]
+const day=86400000,iso=t=>new Date(t).toISOString().slice(0,10),fmt=(t,o)=>new Date(t).toLocaleDateString('en-GB',{...o,timeZone:'UTC'}),done=JSON.parse(localStorage.steps||'{}')
+let base,today
+start.onchange=()=>{if(start.value)end.value=iso(+start.valueAsDate+280*day)}
+end.onchange=()=>{if(end.value)start.value=iso(+end.valueAsDate-280*day)}
+
+const digits=document.querySelectorAll('#clock b')
+for(let i=0;i<75;i++){
+let s=document.createElement('i'),size=5+Math.random()*16
+s.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*76+'%;width:'+size+'px;height:'+size+'px;animation-delay:-'+Math.random()*6+'s'
+document.getElementById('stars').append(s)}
+function tick(){
+let left=Math.max(0,Math.ceil((base+280*day-19800000-Date.now())/1000))
+let values=[Math.floor(left/86400),Math.floor(left/3600)%24,Math.floor(left/60)%60,left%60]
+digits.forEach((el,i)=>{let v=String(values[i]).padStart(2,'0');if(el.textContent!==v){el.textContent=v;el.classList.remove('tick');void el.offsetWidth;el.classList.add('tick')}})}
+setInterval(tick,1000)
+function render(){
+end.value=localStorage.edd||'2027-08-22';end.onchange();base=+start.valueAsDate
+today=Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kolkata'}))
+let n=(today-base)/day,w=Math.floor(n/7)
+
+stage.textContent='TWINKLE’S PREGNANCY'
+dateLine.textContent='Due '+fmt(base+280*day,{dateStyle:'long'})+(n>=0?'  ·  '+w+' weeks, '+n%7+(n%7===1?' day':' days'):'')
+document.querySelector('#center h1').textContent=n>=280?'Estimated due date reached':'Until we meet you'
+tick()
+hero.innerHTML='<small>'+(n<0?'BEFORE START':n>=280?'DUE DATE REVIEW':'TRIMESTER '+(w<14?1:w<28?2:3))+'</small><h1>Twinkle’s pregnancy</h1><b>'+Math.abs(280-n)+'</b> '+(n>280?'days past estimate':'days to go')+'<progress max=280 value="'+n+'"></progress><nav><span>'+(n>=0?w+' weeks, '+n%7+(n%7===1?' day':' days'):'Starts '+start.value)+'</span><span>Due '+fmt(base+280*day,{dateStyle:'medium'})+'</span></nav>'
+list.innerHTML=tasks.map(([w,t,d],i)=>{
+let a=base+w*7*day
+return filter.selectedIndex===2||!!done[i]===!!filter.selectedIndex?'<div class=row><input type=checkbox aria-label="Complete '+t+'" '+(done[i]?'checked':'')+' onchange="done['+i+']=this.checked;localStorage.steps=JSON.stringify(done);render()"><time><b>'+fmt(a,{day:'2-digit'})+'</b>'+fmt(a,{month:'short'})+'</time><details><summary>'+t+'</summary><p>'+d+'</p></details><small>W'+w+(!done[i]&&a<=today?' · NOW':'')+'</small></div>':''}).join('')||'<p>No steps in this view.</p>'}
+function downloadPlan(){
+let stamp=t=>new Date(t).toISOString().replace(/[-:]/g,'').split('.')[0]+'Z',events=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Little Nest//EN']
+tasks.forEach(([w,t],i)=>{let a=base+w*7*day+12600000;if(done[i]||a<Date.now())return
+events.push('BEGIN:VEVENT','UID:'+i+'-'+base+'@littlenest','DTSTAMP:'+stamp(Date.now()),'DTSTART:'+stamp(a),'DURATION:PT15M','SUMMARY:'+t)
+for(let x of ['-P1D','PT0S'])events.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Care reminder','TRIGGER:'+x,'END:VALARM')
+events.push('END:VEVENT')})
+if(events.length===3)return alert('No upcoming steps to export.')
+let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([...events,'END:VCALENDAR'].map(x=>x+'\r\n'),{type:'text/calendar'}));link.download='LittleNest.ics';link.click()}
+render();setInterval(()=>{if(today!==Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kolkata'}))&&!settings.open)render()},60000)
+</script></html>
+
