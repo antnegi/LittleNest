@@ -1,0 +1,66 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Little Nest | Twinkle’s pregnancy</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(94%,1010px);background:#fcfaf7;color:#422f3a;font:16px/1.5 system-ui}header,section,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:25px 0}strong,h1,h2,b{font:normal 32px Georgia}strong{font-size:26px}strong span{color:#bd626a}button,input,select{font:inherit;color:inherit}button,select{border:1px solid #e4dcd9;border-radius:24px;background:white;padding:10px 17px;font-size:14px;cursor:pointer}button:hover{border-color:#a05263}.primary{background:#733c53;color:white;border:0}main{background:linear-gradient(108deg,#f9e7df,#f3ccd0 63%,#e2cddd);border-radius:28px;position:relative;overflow:hidden;padding:38px 5%}svg{position:absolute;right:0;bottom:0;width:48%;height:100%}article{position:relative;width:54%}small{font-size:12px;letter-spacing:1.6px;font-weight:650;color:#864759}h1{font-size:clamp(34px,5vw,55px);letter-spacing:-1.6px;margin:10px 0 16px}b{font-size:42px}progress{width:100%;height:8px;border:0;background:#fff9;border-radius:10px;overflow:hidden;accent-color:#a45466;display:block;margin:18px 0 7px}progress::-webkit-progress-bar{background:#fff9}progress::-webkit-progress-value{background:#a45466;border-radius:12px}nav,footer,p{font-size:14px;color:#715e67}section{margin:30px 0 14px}h2{margin:0}.row{padding:19px 22px;background:white;border-bottom:1px solid #eee7e4;justify-content:start;gap:18px}.row:first-child{background:#fff4ed}#list{border-radius:20px;overflow:hidden;border:1px solid #eee7e4}time{text-align:center;font-size:13px;min-width:53px;color:#944c5d}time b{display:block;font-size:26px}input[type=checkbox]{width:21px;height:21px;accent-color:#87445a;flex:none;cursor:pointer}details{flex:1}summary{cursor:pointer;font-weight:600}summary::marker{color:#b36d79}input:checked~details summary{text-decoration:line-through;color:#81777c}footer{margin:24px 0 50px}a{color:#88465b}dialog{max-width:min(430px,94%);border:none;border-radius:20px;padding:28px;color:inherit}dialog::backdrop{background:#321b2955}input[type=date]{padding:10px;margin:12px 0;width:100%}
+@media(max-width:680px){body{width:92%}main{padding:25px 6% 115px}article{width:100%}svg{height:138px;width:210px;right:-10px;bottom:-12px}header{flex-wrap:wrap;padding:16px 0}strong{font-size:21px}button,select{padding:9px 11px;font-size:13px}.row{padding:16px 10px;gap:9px}h2{font-size:25px}nav{font-size:12px}.row small{letter-spacing:0.6px}}
+</style>
+<header><strong><span>♥</span> Little Nest</strong><div><button onclick="settings.showModal()">Edit dates</button> <button class=primary onclick="alerts.showModal()">Reminders</button></div></header>
+<main>
+<svg viewBox="0 0 460 330" aria-hidden="true">
+<defs><linearGradient id=g x2=".6" y2="1"><stop stop-color="#ffefbf"/><stop offset="1" stop-color="#ffb579"/></linearGradient><path id=s d="M0 -13 Q1 -1 9 0 Q1 1 0 13 Q-1 1 -9 0 Q-1 -1 0 -13" fill="#fff8d9"/><path id=c d="M0 80Q0 43 46 43C55 -9 130 -13 146 35Q190 13 210 61Q240 56 258 80Z"/></defs>
+<circle cx="245" cy="158" r="148" fill="#fff4dc" opacity=".25"/>
+<use href="#c" x="244" y="166" fill="#fff4ef" opacity=".65"/>
+<path d="M271 44A115 115 0 1 0 348 221Q254 238 216 161Q185 93 271 44" fill="url(#g)" stroke="#ffedc4" stroke-width="3"/>
+<ellipse cx="156" cy="173" rx="16" ry="10" fill="#ef947d" opacity=".65"/>
+<path d="M153 141q11 15 25 1m-5 26q9 10 17 0" fill="none" stroke="#7b4946" stroke-width="3" stroke-linecap="round"/>
+<g fill="#fff8ef"><use href="#c" x="22" y="215"/><use href="#c" x="182" y="228"/><use href="#c" x="318" y="194"/><path d="M0 330V298Q28 260 95 285L460 270V330"/></g>
+<use href="#s" x="77" y="108"/><use href="#s" x="289" y="130"/><use href="#s" x="383" y="76"/><use href="#s" x="54" y="205"/><use href="#s" x="350" y="162"/><g fill="white"><circle cx="112" cy="55" r="3"/><circle cx="262" cy="176" r="4"/><circle cx="410" cy="138" r="3"/><circle cx="319" cy="68" r="4"/></g></svg>
+<article id=hero></article></main>
+<section><h2>Care timeline</h2><select id=filter aria-label="Filter timeline" onchange="render()"><option>Upcoming</option><option>Completed</option><option>All steps</option></select></section>
+<div id=list></div>
+<footer>These are planning dates. Follow Twinkle’s obstetrician’s schedule, especially for a multiple or higher-risk pregnancy. Contact maternity care immediately for bleeding, severe pain, fluid leakage or reduced movements once established. Don’t wait for a reminder.
+<p>Saved in this browser only · Guidance from <a href="https://nhm.gov.in/index1.php?lang=1&level=2&lid=218&sublinkid=822">India NHM</a>, <a href="https://cdn.who.int/media/docs/default-source/tetanus/9789241515610-eng.pdf">WHO</a> and <a href="https://www.nhs.uk/pregnancy/your-pregnancy-care/ultrasound-scans/">NHS</a></p></footer>
+<dialog id=settings><h2>Pregnancy dates</h2><p>Change either date to recalculate the timeline. A clinician’s due date takes priority. The start date then represents the equivalent dating reference.</p>Start date (initially LMP)<input type=date id=start>Estimated due date<input type=date id=end><button onclick="settings.close();render()">Cancel</button> <button class=primary onclick="if(end.value){localStorage.edd=end.value;settings.close();render()}">Save dates</button></dialog>
+<dialog id=alerts><h2>Calendar reminders</h2><p>Import the downloaded file into each person’s calendar. It includes future unchecked steps at 9 am India time with alerts one day before and at the start. Check your calendar’s notification settings after import.</p><p>Events contain care details. Choose a private calendar. Imports don’t sync. Remove old events before importing a revised plan.</p><button onclick="alerts.close()">Close</button> <button class=primary onclick="downloadPlan()">Download .ics</button></dialog>
+<script>
+const tasks=[
+[5,'Book the first antenatal visit','Register early. Review folic acid, medicines, health history and whether an early ultrasound is needed.'],
+[5,'Plan baseline tests and vaccines','Ask about CBC, blood group and Rh, antibodies, urine, thyroid, glucose, HIV, hepatitis B and syphilis screening. Review Td history and schedule any doses with the clinic.'],
+[7,'Review early results','Discuss dating, pregnancy location and number of babies with the doctor. Confirm the next visit.'],
+[9,'Book first-trimester screening','Discuss screening choices and timing before the scan window. Check the next Td dose date if applicable.'],
+[11,'Dating and NT scan discussion','Weeks 11–14. Confirm exact timing with the scan centre and review screening results with the doctor.'],
+[14,'Review supplements','Confirm prescribed iron, folic acid and calcium timing. Book the anatomy scan.'],
+[16,'Check in with the clinic','Review results, blood pressure and any symptoms. Confirm vaccination appointments.'],
+[18,'Anatomy scan','Usually weeks 18–21. Bring previous reports and arrange a review.'],
+[20,'Midpregnancy appointment','Discuss scan findings, blood pressure, urine checks and when to expect movements.'],
+[24,'Gestational diabetes screening','If early testing was normal, arrange repeat screening at 24–28 weeks. Follow the lab’s instructions.'],
+[26,'Review glucose and growth','Review results and discuss fetal movement patterns, blood pressure and repeat blood counts.'],
+[28,'Review Rh status and immunisations','Ask about anti-D if Rh negative, repeat blood tests and any vaccines due.'],
+[30,'Growth check and hospital planning','Discuss growth, movement and blood pressure. Check maternity coverage and hospital admission steps.'],
+[32,'Prepare for delivery','Plan transport, support at home and emergency contacts. Ask whether further scans are advised.'],
+[34,'Antenatal visit and hospital bag','Review growth and birth preferences. Pack records, essentials and identification.'],
+[36,'Check baby’s position','Review labour signs, when to go in and how to contact the maternity unit.'],
+[38,'Late pregnancy appointment','Confirm the birth plan, feeding support and postnatal follow-up.'],
+[40,'Due date review','If still pregnant, confirm monitoring and delivery plans with the maternity team.']]
+const day=86400000,iso=t=>new Date(t).toISOString().slice(0,10),fmt=(t,o)=>new Date(t).toLocaleDateString('en-GB',{...o,timeZone:'UTC'}),done=JSON.parse(localStorage.steps||'{}')
+let base,today
+start.onchange=()=>{if(start.value)end.value=iso(+start.valueAsDate+280*day)}
+end.onchange=()=>{if(end.value)start.value=iso(+end.valueAsDate-280*day)}
+function render(){
+end.value=localStorage.edd||'2027-08-22';end.onchange();base=+start.valueAsDate
+today=Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kolkata'}))
+let n=(today-base)/day,w=Math.floor(n/7)
+hero.innerHTML='<small>'+(n<0?'BEFORE START':n>=280?'DUE DATE REVIEW':'TRIMESTER '+(w<14?1:w<28?2:3))+'</small><h1>Twinkle’s pregnancy</h1><b>'+Math.abs(280-n)+'</b> '+(n>280?'days past estimate':'days to go')+'<progress max=280 value="'+n+'"></progress><nav><span>'+(n>=0?w+' weeks, '+n%7+(n%7===1?' day':' days'):'Starts '+start.value)+'</span><span>Due '+fmt(base+280*day,{dateStyle:'medium'})+'</span></nav>'
+list.innerHTML=tasks.map(([w,t,d],i)=>{
+let a=base+w*7*day
+return filter.selectedIndex===2||!!done[i]===!!filter.selectedIndex?'<div class=row><input type=checkbox aria-label="Complete '+t+'" '+(done[i]?'checked':'')+' onchange="done['+i+']=this.checked;localStorage.steps=JSON.stringify(done);render()"><time><b>'+fmt(a,{day:'2-digit'})+'</b>'+fmt(a,{month:'short'})+'</time><details><summary>'+t+'</summary><p>'+d+'</p></details><small>W'+w+(!done[i]&&a<=today?' · NOW':'')+'</small></div>':''}).join('')||'<p>No steps in this view.</p>'}
+function downloadPlan(){
+let stamp=t=>new Date(t).toISOString().replace(/[-:]/g,'').split('.')[0]+'Z',events=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Little Nest//EN']
+tasks.forEach(([w,t],i)=>{let a=base+w*7*day+12600000;if(done[i]||a<Date.now())return
+events.push('BEGIN:VEVENT','UID:'+i+'-'+base+'@littlenest','DTSTAMP:'+stamp(Date.now()),'DTSTART:'+stamp(a),'DURATION:PT15M','SUMMARY:'+t)
+for(let x of ['-P1D','PT0S'])events.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Care reminder','TRIGGER:'+x,'END:VALARM')
+events.push('END:VEVENT')})
+if(events.length===3)return alert('No upcoming steps to export.')
+let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([...events,'END:VCALENDAR'].map(x=>x+'\r\n'),{type:'text/calendar'}));link.download='LittleNest.ics';link.click()}
+render();setInterval(()=>{if(today!==Date.parse(new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kolkata'}))&&!settings.open)render()},60000)
+</script></html>
+
